@@ -48,8 +48,8 @@ Facial-Attendance-Recognition-System/
 ## ▶️ How to Run
 
 ```bash
-git clone https://github.com/Aadarsh-Rajput/Facial-attendance-Recognation-System.git
-cd Facial-attendance-Recognation-System
+git clone https://github.com/Aadarsh-Rajput/Facial-Attendance-Recognition-System.git
+cd Facial-Attendance-Recognition-System
 pip install -r requirements.txt
 python attendance.py
 ```
