@@ -2,7 +2,9 @@ import requests
 import cv2
 import numpy as np
 
-url = "http://192.168.0.6:8080/shot.jpg"
+# Phone IP-camera URL: set your own IP here, or set the IP_CAMERA_URL environment variable.
+import os
+url = os.environ.get("IP_CAMERA_URL", "http://192.168.1.100:8080/shot.jpg")
 
 while True:
     cam = requests.get(url)
