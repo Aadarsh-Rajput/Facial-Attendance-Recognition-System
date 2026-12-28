@@ -1,230 +1,61 @@
-# 🎓 Face Recognition Based Attendance Management System
+# 🎓 Face Recognition Attendance System
 
-An intelligent attendance management system that uses Computer Vision and Facial Recognition to automatically mark student attendance. The system eliminates manual attendance processes and provides a fast, accurate, and secure way to record attendance in classrooms.
+An intelligent attendance management system that uses computer vision and face recognition to automatically mark student attendance. It removes manual attendance work and records attendance quickly and accurately in classrooms.
 
----
+## 📌 Overview
 
-## 📌 Project Overview
+Traditional attendance systems are time-consuming and prone to human error. This project automates the full flow:
 
-Traditional attendance systems are time-consuming and prone to human error. This project automates attendance recording using face recognition technology.
-
-The system captures student images, trains a facial recognition model, identifies students in real time through a webcam, and records attendance automatically.
-
----
+1. Register a student and capture face images
+2. Train the face recognition model
+3. Recognise students in real time through a webcam
+4. Record attendance automatically, subject-wise, in CSV files
 
 ## ✨ Features
 
-* Student Registration using Face Images
-* Face Detection using Haar Cascade Classifier
-* Face Recognition using LBPH Algorithm
-* Automatic Attendance Marking
-* Manual Attendance Entry Option
-* Attendance Report Generation
-* Subject-wise Attendance Records
-* User-Friendly GUI using Tkinter
-* CSV-based Data Storage
-
----
+- Student registration using face images
+- Face detection using Haar Cascade classifier
+- Face recognition using the LBPH algorithm
+- Automatic attendance marking through webcam
+- Manual attendance entry option
+- Attendance report viewing, subject-wise records
+- User-friendly Tkinter GUI with text-to-speech prompts
+- CSV-based data storage
 
 ## 🛠️ Technologies Used
 
-### Programming Language
-
-* Python
-
-### Computer Vision
-
-* OpenCV
-* Haar Cascade Classifier
-* LBPH Face Recognizer
-
-### GUI
-
-* Tkinter
-
-### Data Processing
-
-* NumPy
-* Pandas
-
-### Additional Libraries
-
-* Pillow
-* pyttsx3 (Text-to-Speech)
-
----
+- **Language:** Python
+- **Computer Vision:** OpenCV, Haar Cascade, LBPH Face Recognizer
+- **GUI:** Tkinter
+- **Data:** NumPy, Pandas, Pillow, pyttsx3
 
 ## 📂 Project Structure
 
 ```text
-FaceRecognitionAttendanceSystem/
-│
-├── attendance.py
-├── automaticAttedance.py
-├── takeImage.py
-├── trainImage.py
-├── show_attendance.py
-├── takemanually.py
-├── test.py
-│
-├── TrainingImage/
-├── TrainingImageLabel/
-├── Attendance/
-├── StudentDetails/
-│
+Facial-Attendance-Recognition-System/
+├── attendance.py            # Main GUI application
+├── automaticAttedance.py    # Automatic attendance marking
+├── takeImage.py             # Capture student face images
+├── trainImage.py            # Train the recognition model
+├── show_attendance.py       # View attendance reports
+├── takemanually.py          # Manual attendance entry
 ├── haarcascade_frontalface_default.xml
 ├── haarcascade_frontalface_alt.xml
-│
 ├── requirements.txt
 └── README.md
 ```
 
----
-
-## ⚙️ Working Procedure
-
-### Step 1: Register Student
-
-* Enter Enrollment Number
-* Enter Student Name
-* Capture Face Images
-* Store Images for Training
-
-### Step 2: Train Model
-
-* Extract facial features
-* Train LBPH Face Recognition Model
-* Save trained model file
-
-### Step 3: Automatic Attendance
-
-* Start webcam
-* Detect faces
-* Recognize registered students
-* Mark attendance automatically
-
-### Step 4: Generate Attendance Reports
-
-* Attendance stored in CSV format
-* Subject-wise attendance tracking
-* Attendance percentage calculation
-
----
-
-## 🧠 Face Recognition Workflow
-
-```text
-Student Registration
-        │
-        ▼
-Face Image Capture
-        │
-        ▼
-Dataset Creation
-        │
-        ▼
-LBPH Model Training
-        │
-        ▼
-Real-Time Face Recognition
-        │
-        ▼
-Automatic Attendance Marking
-        │
-        ▼
-Attendance Report Generation
-```
-
----
-
-## 📦 Installation
-
-### Clone Repository
+## ▶️ How to Run
 
 ```bash
-git clone https://github.com/yourusername/FacialAttendanceSystem.git
-cd FacialAttendanceSystem
-```
-
-### Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Activate Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/Mac:
-
-```bash
-source venv/bin/activate
-```
-
-### Install Dependencies
-
-```bash
+git clone https://github.com/Aadarsh-Rajput/Facial-attendance-Recognation-System.git
+cd Facial-attendance-Recognation-System
 pip install -r requirements.txt
-```
-
-### Run Project
-
-```bash
 python attendance.py
 ```
 
----
-
-## 📋 Dependencies
-
-* NumPy
-* OpenCV
-* OpenCV-Contrib
-* Pandas
-* Pillow
-* OpenPyXL
-* pyttsx3
-
----
-
-## 🎯 Applications
-
-* Colleges
-* Schools
-* Coaching Institutes
-* Training Centers
-* Corporate Employee Attendance Systems
-
----
-
-## 🚀 Future Enhancements
-
-* Cloud Database Integration
-* Mobile Application Support
-* Multi-Camera Attendance System
-* Email Notifications
-* Attendance Analytics Dashboard
-* Face Mask Detection Support
-
----
+A webcam is required for face capture and automatic attendance.
 
 ## 👨‍💻 Author
 
-**Amos Gaikwad, Shreyash Bhagat, Aadarsh Rajput, Praj Tarapurkar**
-
-B.Tech Computer Science Engineering
-
-MIT ADT University
-
----
-
-## 📜 License
-
-This project is intended for educational and research purposes.
-
-Feel free to use, modify, and improve the project with proper attribution.
+**Aadarsh Rajput** — [GitHub](https://github.com/Aadarsh-Rajput) · [LinkedIn](https://www.linkedin.com/in/aadarsh-rajput-00701a368)
