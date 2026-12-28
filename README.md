@@ -1,4 +1,13 @@
-# 🎓 Face Recognition Attendance System
+<div align="center">
+
+<img src="./banner.svg" width="100%" alt="Facial Attendance System" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Python-0e75b6?style=for-the-badge" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-0e75b6?style=for-the-badge" alt="OpenCV" /> <img src="https://img.shields.io/badge/Computer%20Vision-0e75b6?style=for-the-badge" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Tkinter-0e75b6?style=for-the-badge" alt="Tkinter" />
+<img src="https://img.shields.io/badge/License-MIT-e8830c?style=for-the-badge" alt="MIT License" />
+
+</div>
 
 An intelligent attendance management system that uses computer vision and face recognition to automatically mark student attendance. It removes manual attendance work and records attendance quickly and accurately in classrooms.
 
